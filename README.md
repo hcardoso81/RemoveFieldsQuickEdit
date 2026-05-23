@@ -1,5 +1,10 @@
 # Remove Fields Quick Edit
 
+![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B?logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Admin-323330?logo=javascript&logoColor=F7DF1E)
+![License](https://img.shields.io/badge/License-Private-lightgrey)
+
 Plugin personalizado de WordPress para Chip Tecnologia. Quita campos innecesarios de la interfaz de edicion rapida y edicion por lotes.
 
 ## Objetivo
