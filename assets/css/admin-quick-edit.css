@@ -1,0 +1,17 @@
+.inline-edit-row select[name="page_template"],
+.inline-edit-row select[name="cs_replacement_main-footer"],
+.inline-edit-row select[name="cs_replacement_smartmag-primary"],
+#bulk-edit select[name="page_template"],
+#bulk-edit select[name="cs_replacement_main-footer"],
+#bulk-edit select[name="cs_replacement_smartmag-primary"] {
+    display: none !important;
+}
+
+.inline-edit-row label:has(select[name="page_template"]),
+.inline-edit-row label:has(select[name="cs_replacement_main-footer"]),
+.inline-edit-row label:has(select[name="cs_replacement_smartmag-primary"]),
+#bulk-edit label:has(select[name="page_template"]),
+#bulk-edit label:has(select[name="cs_replacement_main-footer"]),
+#bulk-edit label:has(select[name="cs_replacement_smartmag-primary"]) {
+    display: none !important;
+}
